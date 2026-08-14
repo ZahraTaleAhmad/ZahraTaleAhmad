@@ -35,19 +35,27 @@ My experience includes:
 
 ## 🚀 Featured Projects
 
-### Payment & POS Transaction Processing System
+### 💳 Payment & POS Transaction Processing System
 
 C++ / Qt / Embedded Linux / ISO 8583 payment transaction processing and POS software.
 
 [View Project](https://github.com/ZahraTaleAhmad/payment-pos-system)
 
-### Secure C++ Networking & Communication System
+---
 
-C++ networking, WebSocket, TCP/IP, TLS, OpenSSL and concurrent communication components.
+### 🔐 Secure C++ Networking & Communication System
 
-### Cross-Platform Industrial Software System
+C++ networking and secure communication using TCP/IP, WebSocket, TLS, OpenSSL and Boost.
 
-C++ / Qt cross-platform software with Windows-to-Linux migration, system-level programming and multithreading.
+[View Project](https://github.com/ZahraTaleAhmad/secure-cpp-networking)
+
+---
+
+### 🏭 Cross-Platform Industrial Software System
+
+C++ / Qt cross-platform industrial software with Windows-to-Linux migration, multithreading and system-level programming.
+
+[View Project](https://github.com/ZahraTaleAhmad/cross-platform-industrial-system)
 
 ## 🛠️ Technologies
 

@@ -87,6 +87,6 @@ CMake · Git · Docker · SQL · Wireshark
 
 📧 Email: z.taleahmad@gmail.com
 
-📍 Yerevan, Armenia
+📍 Turin, Italy
 
 🔗 [LinkedIn](https://linkedin.com/in/zahra-taleahmad-64508573)
